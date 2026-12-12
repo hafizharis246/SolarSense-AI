@@ -1,0 +1,12 @@
+{
+    "test_accuracy": 0.8769230769230769,
+    "macro_precision": 0.8667502612330199,
+    "macro_recall": 0.9047619047619048,
+    "macro_f1": 0.8817058369193423,
+    "number_of_test_images": 65,
+    "class_names": [
+        "Clean",
+        "Dusty",
+        "Visibly_Damaged"
+    ]
+}
