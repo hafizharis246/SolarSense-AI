@@ -2,6 +2,8 @@
 
 SolarSense AI is an image-classification project that identifies the visible condition of a solar panel:
 
+**[View the live Streamlit application](https://tzdmglnruqojwrpgk8wczh.streamlit.app/)**
+
 - **Clean** - the panel does not appear to require cleaning or physical maintenance.
 - **Dusty** - dust or surface contamination appears to be present.
 - **Visibly_Damaged** - visible physical damage is detectable.
